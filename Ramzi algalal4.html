@@ -9,8 +9,9 @@
     <meta name="description" content="منصة رمزي الجلال لتقديم حلول متكاملة في تطوير الأعمال، إنشاء وتصميم المتاجر الإلكترونية (سلة، زد، Shopify، WordPress، OpenCart)، ربط بوابات الدفع والشحن، والتسويق الرقمي.">
     <meta name="keywords" content="رمزي الجلال, حلول المتاجر, تطوير الأعمال, إنشاء متجر إلكتروني, متجر سلة, متجر زد, Shopify, WordPress, OpenCart, تسويق إلكتروني, ربط بوابات الدفع, CAPI">
     <meta name="author" content="رمزي الجلال">
-
-    <!-- استدعاء خط Cairo وأيقونات FontAwesome -->
+    <meta name="google-site-verification" content="jnb4ZAprkdWQLnyKBzvkwD_0wArZygsQoA4bY4X5Vcs" />
+    
+    <!-- استدعاء خط Cairo وأيقونات FontAwesome بشكل صحيح -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -39,16 +40,17 @@
             color: var(--text-main);
             line-height: 1.6;
             overflow-x: hidden;
+            padding-top: 70px;
         }
 
-        /* 1. الشريط العلوي ثابت احترافي Navbar */
+        /* الشريط العلوي الثابت */
         nav {
             position: fixed;
             top: 0;
             left: 0;
             right: 0;
             height: 70px;
-            background: rgba(11, 15, 25, 0.85);
+            background: rgba(11, 15, 25, 0.9);
             backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--card-border);
             z-index: 1000;
@@ -61,23 +63,21 @@
         .nav-logo {
             display: flex;
             align-items: center;
-            gap: 10px;
-            font-size: 1.3rem;
-            font-weight: 900;
-            color: #fff;
+            gap: 12px;
             text-decoration: none;
         }
 
-        .nav-logo-icon {
-            width: 38px;
-            height: 38px;
-            background: linear-gradient(135deg, var(--primary), var(--accent));
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.1rem;
+        .logo-img {
+            height: 48px;
+            width: auto;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .nav-logo-text {
+            font-size: 1.2rem;
+            font-weight: 900;
+            color: #fff;
         }
 
         .nav-links {
@@ -116,11 +116,12 @@
             display: flex;
             align-items: center;
             gap: 6px;
+            text-decoration: none;
         }
 
         /* الهيدر والترويسة */
         header {
-            padding: 140px 20px 60px;
+            padding: 100px 20px 60px;
             text-align: center;
             background: radial-gradient(circle at 50% 0%, #1e1b4b 0%, var(--bg-dark) 75%);
             position: relative;
@@ -197,7 +198,7 @@
             background: rgba(255, 255, 255, 0.05);
         }
 
-        /* 2. قسم الإحصائيات السريعة */
+        /* الإحصائيات السريعة */
         .stats-section {
             display: flex;
             justify-content: center;
@@ -265,7 +266,7 @@
             100% { transform: translateX(calc(-250px * 5)); }
         }
 
-        /* حاوي المحتوى الرئيسي */
+        /* المحتوى الرئيسي */
         .container {
             max-width: 1200px;
             margin: 0 auto;
@@ -283,7 +284,6 @@
             margin-bottom: 10px;
         }
 
-        /* شبكة الخدمات العامة */
         .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -330,7 +330,192 @@
             font-size: 0.98rem;
         }
 
-        /* قسم اختيار المنصة */
+        /* معرض المتاجر */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 70px;
+        }
+
+        .portfolio-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: right;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--accent);
+            box-shadow: 0 15px 35px rgba(16, 185, 129, 0.2);
+        }
+
+        .portfolio-tag {
+            background: rgba(16, 185, 129, 0.15);
+            color: var(--accent);
+            padding: 5px 12px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 15px;
+            width: fit-content;
+        }
+
+        .portfolio-card h3 {
+            color: #fff;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .portfolio-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .portfolio-link {
+            color: #60a5fa;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: gap 0.2s ease;
+        }
+
+        .portfolio-link:hover {
+            gap: 12px;
+            color: #93c5fd;
+        }
+
+        /* قسم آراء العملاء النظيف والخالي من الأخطاء */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 30px;
+            margin-bottom: 70px;
+        }
+
+        .testimonial-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(16, 185, 129, 0.15);
+        }
+
+        .stars {
+            color: #f59e0b;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            color: #e2e8f0;
+            font-size: 1.02rem;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-top: 1px solid var(--card-border);
+            padding-top: 20px;
+        }
+
+        .author-avatar {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 700;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .author-info h4 {
+            color: #fff;
+            font-size: 1.05rem;
+            margin-bottom: 2px;
+        }
+
+        .author-store {
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .author-store a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        /* قسم كلمة المطور والمؤسس */
+        .about-developer {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(15, 23, 42, 0.95) 100%);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 50px 40px;
+            margin-bottom: 70px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .developer-avatar {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary);
+            box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
+            flex-shrink: 0;
+        }
+
+        .developer-info h3 {
+            color: #fff;
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .developer-role {
+            color: var(--accent);
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .developer-quote {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
         .platforms-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -360,7 +545,6 @@
             display: block;
         }
 
-        /* قسم التفاعل وتحديد الطلب */
         .builder-section {
             background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.9) 100%);
             border: 1px solid var(--card-border);
@@ -416,7 +600,7 @@
             margin-top: 30px;
         }
 
-        /* 3. زر الواتساب العائم */
+        /* زر الواتساب العائم */
         .floating-wa {
             position: fixed;
             bottom: 25px;
@@ -440,7 +624,6 @@
             transform: scale(1.1);
         }
 
-        /* الفوتر */
         footer {
             text-align: center;
             padding: 40px 20px;
@@ -454,33 +637,37 @@
             h1 { font-size: 2.1rem; }
             .container { padding: 40px 15px; }
             .builder-section { padding: 30px 15px; }
+            .about-developer { flex-direction: column; text-align: center; padding: 30px 20px; }
         }
     </style>
 </head>
 <body>
 
-    <!-- 1. الشريط العلوي الثابت -->
+    <!-- الشريط العلوي الثابت مع اللوجو -->
     <nav>
         <a href="#" class="nav-logo">
-            <div class="nav-logo-icon"><i class="fa-solid fa-code"></i></div>
-            <span>رمزي الجلال</span>
+            <img src="ramzy_galal_logo.png" alt="رمزي الجلال" class="logo-img">
+            <span class="nav-logo-text">رمزي الجلال</span>
         </a>
 
         <ul class="nav-links">
+            <li><a href="#about">عن المطور</a></li>
+            <li><a href="#portfolio">نماذج الأعمال</a></li>
+            <li><a href="#results">آراء العملاء</a></li>
             <li><a href="#services">الخدمات</a></li>
             <li><a href="#platforms">المنصات</a></li>
             <li><a href="#builder">صمّم خطتك</a></li>
         </ul>
 
         <div class="nav-actions">
-            <button class="lang-switch" onclick="toggleLang()"><i class="fa-solid fa-globe"></i> English</button>
+            <a href="index-en.html" class="lang-switch"><i class="fa-solid fa-globe"></i> English</a>
             <a href="https://wa.me/966500510823" target="_blank" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.9rem;">
                 تواصل مباشر
             </a>
         </div>
     </nav>
 
-    <!-- الترويسة الرئيسية -->
+    <!-- الهيدر والترويسة -->
     <header>
         <span class="badge"><i class="fa-solid fa-chart-line"></i> حلول المتاجر وتطوير الأعمال</span>
         <h1>الوجهة المتكاملة للتوسع الرقمي وزيادة المبيعات</h1>
@@ -491,7 +678,6 @@
             <a href="#builder" class="btn btn-outline">صمّم خطة عملك الآن</a>
         </div>
 
-        <!-- 2. أرقام إحصائية تعزز ثقة العميل -->
         <div class="stats-section">
             <div class="stat-item">
                 <div class="stat-number">+50</div>
@@ -527,6 +713,135 @@
     </div>
 
     <div class="container">
+
+        <!-- قسم كلمة المطور والرؤية -->
+        <div class="about-developer" id="about">
+            <img src="ramzy_profile.jpg" alt="رمزي الجلال" class="developer-avatar" onerror="this.src='ramzy_galal_logo.png'">
+            <div class="developer-info">
+                <h3>رمزي الجلال</h3>
+                <div class="developer-role">مطور ومستشار حلول المتاجر والتجارة الرقمية</div>
+                <p class="developer-quote">
+                    "نجاح متجرك الإلكتروني لا يتوقف فقط عند التصميم الأنيق، بل يبدأ من تحسين تجربة المستخدم، وأتمتة العمليات، وبناء استراتيجيات تسويقية تعتمد على البيانات وتوليد المبيعات الحقيقية. نسعى دائماً لتحويل أفكارك التجارية إلى كيان رقمي ناجح ومستدام."
+                </p>
+            </div>
+        </div>
+
+        <!-- معرض المتاجر -->
+        <div class="section-title" id="portfolio">
+            <h2>نماذج من مشاريعنا الحية</h2>
+            <p style="color: var(--text-muted);">متاجر إلكترونية حقيقية قمنا بتطويرها وإدارتها بنجاح</p>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-card">
+                <div>
+                    <span class="portfolio-tag"><i class="fa-brands fa-shopify"></i> منصة Shopify</span>
+                    <h3>متجر جلسات المنزل</h3>
+                    <p>متجر متخصص في الأثاث والجلسات المنزلية، تم تأسيسه وتصميمه بالكامل عبر منصة Shopify مع تجربة تسوق سلسة وتكامل مع خيارات الدفع.</p>
+                </div>
+                <a href="https://www.jalasathome.com/" target="_blank" rel="noopener" class="portfolio-link">
+                    زيارة المتجر المباشر <i class="fa-solid fa-arrow-left"></i>
+                </a>
+            </div>
+
+            <div class="portfolio-card">
+                <div>
+                    <span class="portfolio-tag"><i class="fa-solid fa-store"></i> تجارة إلكترونية متكاملة</span>
+                    <h3>متجر لينيوهوم (Linyo Home)</h3>
+                    <p>علامة تجارية متخصصة في مستلزمات المنزل العصري، تم تجهيز وتطوير واجهاتها لتقديم تجربة شرائية سريعة وجذابة للمستهلك.</p>
+                </div>
+                <a href="https://linyohome.com/ar-sa/" target="_blank" rel="noopener" class="portfolio-link">
+                    زيارة المتجر المباشر <i class="fa-solid fa-arrow-left"></i>
+                </a>
+            </div>
+
+            <div class="portfolio-card">
+                <div>
+                    <span class="portfolio-tag"><i class="fa-solid fa-chart-line"></i> تطوير وإدارة شاملة</span>
+                    <h3>متجر ريوم السعودية</h3>
+                    <p>علامة سعودية متميزة نقوم حالياً بالإشراف الكامل عليها، وتطوير عملياتها التشغيلية وحملاتها التسويقية لزيادة النمو والمبيعات.</p>
+                </div>
+                <a href="https://www.reoomsaudi.sa/" target="_blank" rel="noopener" class="portfolio-link">
+                    زيارة المتجر المباشر <i class="fa-solid fa-arrow-left"></i>
+                </a>
+            </div>
+
+            <div class="portfolio-card">
+                <div>
+                    <span class="portfolio-tag"><i class="fa-solid fa-basket-shopping"></i> منصة سلة</span>
+                    <h3>متجر سكرة للعود</h3>
+                    <p>متجر متخصص في البخور والعود الفاخر، تم تخصيص واجهاته وتجهيز تجربة تسوق متكاملة تبرز هوية العلامة وتدعم سهولة الطلب.</p>
+                </div>
+                <a href="https://sukraoud.com/ar" target="_blank" rel="noopener" class="portfolio-link">
+                    زيارة المتجر المباشر <i class="fa-solid fa-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- قسم آراء العملاء النظيف -->
+        <div class="section-title" id="results">
+            <h2>قصص نجاح وأرقام حقيقية من عملائنا</h2>
+            <p style="color: var(--text-muted);">شهادات مبنية على الأداء والنتائج الملموسة بعد تطوير المتاجر</p>
+        </div>
+
+        <div class="testimonials-grid">
+            <!-- التقييم الأول -->
+            <div class="testimonial-card">
+                <div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "بعد إعداد تتبع الـ CAPI بالكامل وتفعيل حملات السلات المتروكة والأتمتة، انخفضت لدينا تكلفة الإعلانات بشكل ملحوظ وزادت مبيعاتنا خلال أول شهرين فقط. الشغل احترافي ومبني على الأرقام الحقيقية."
+                    </p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">ر</div>
+                    <div class="author-info">
+                        <h4>إدارة التشغيل</h4>
+                        <span class="author-store">متجر <a href="https://reoomsaudi.sa" target="_blank" rel="noopener">ريوم السعودية</a></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- التقييم الثاني -->
+            <div class="testimonial-card">
+                <div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "تأسيس متجرنا على Shopify وتجهيز تجربة المستخدم السلسة ساعدنا جداً في استقبال الطلبات دون أي تعقيد تقني. المتابعة والدعم الفني مستمر حتى بعد تسليم المتجر."
+                    </p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">ج</div>
+                    <div class="author-info">
+                        <h4>مؤسس المتجر</h4>
+                        <span class="author-store">متجر جلسات المنزل (Shopify)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- التقييم الثالث -->
+            <div class="testimonial-card">
+                <div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "الواجهات والتعديلات البرمجية التي تمت على متجرنا جعلت التصفح سريعاً وجذاباً جداً للمستهلك، الربط التقني ببوابات الشحن والدفع تم بأعلى كفاءة وسرعة."
+                    </p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">ل</div>
+                    <div class="author-info">
+                        <h4>المدير التنفيذي</h4>
+                        <span class="author-store">علامة لينيوهوم التجارية</span>
+                    </div>
+                </div>
+            </div>
+        </div>
 
         <!-- ركائز الخدمات -->
         <div class="section-title" id="services">
@@ -631,7 +946,7 @@
 
     </div>
 
-    <!-- 3. زر الواتساب العائم -->
+    <!-- زر الواتساب العائم -->
     <a href="https://wa.me/966500510823" target="_blank" class="floating-wa" title="تواصل عبر الواتساب">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
@@ -680,10 +995,6 @@
             }
             
             waLink.href = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(textMsg);
-        }
-
-        function toggleLang() {
-            alert("سيتم إطلاق النسخة الإنجليزية قريباً!");
         }
 
         updateSummary();
