@@ -663,7 +663,7 @@
 
         <div class="nav-actions">
             <a href="index.html" class="lang-switch"><i class="fa-solid fa-globe"></i> العربية</a>
-            <a href="https://wa.me/966500510823" target="_blank" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.9rem;">
+            <a href="https://wa.me/966500510823" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.9rem;">
                 Direct Contact
             </a>
         </div>
@@ -676,7 +676,7 @@
         <p class="hero-desc">We offer business development strategies, high-performing e-commerce store design, and marketing campaign management to guarantee your highest ROI.</p>
         
         <div class="cta-buttons">
-            <a href="https://wa.me/966500510823" target="_blank" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> Contact via WhatsApp</a>
+            <a href="https://wa.me/966500510823" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> Contact via WhatsApp</a>
             <a href="#builder" class="btn btn-outline">Design Your Plan Now</a>
         </div>
 
@@ -741,7 +741,7 @@
                     <h3>Jalasat Home</h3>
                     <p>A specialized home furniture and seating store, fully established and designed on Shopify with smooth shopping and payment integrations.</p>
                 </div>
-                <a href="https://www.jalasathome.com/" target="_blank" class="portfolio-link">
+                <a href="https://www.jalasathome.com/" target="_blank" rel="noopener" class="portfolio-link">
                     Visit Live Store <i class="fa-solid fa-arrow-right"></i>
                 </a>
             </div>
@@ -752,7 +752,7 @@
                     <h3>Linyo Home</h3>
                     <p>A modern home essentials brand, with tailored interfaces providing a fast and engaging shopping experience for consumers.</p>
                 </div>
-                <a href="https://linyohome.com/ar-sa/" target="_blank" class="portfolio-link">
+                <a href="https://linyohome.com/ar-sa/" target="_blank" rel="noopener" class="portfolio-link">
                     Visit Live Store <i class="fa-solid fa-arrow-right"></i>
                 </a>
             </div>
@@ -763,7 +763,18 @@
                     <h3>Reoom Saudi</h3>
                     <p>A prominent Saudi brand we currently oversee completely, scaling its operational processes and marketing campaigns for high growth.</p>
                 </div>
-                <a href="https://www.reoomsaudi.sa/" target="_blank" class="portfolio-link">
+                <a href="https://www.reoomsaudi.sa/" target="_blank" rel="noopener" class="portfolio-link">
+                    Visit Live Store <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="portfolio-card">
+                <div>
+                    <span class="portfolio-tag"><i class="fa-solid fa-basket-shopping"></i> Salla Platform</span>
+                    <h3>Sukra Oud Store</h3>
+                    <p>A luxury oud and bukhoor store, customized with a refined storefront experience and seamless checkout flow tailored to the brand identity.</p>
+                </div>
+                <a href="https://sukraoud.com/ar" target="_blank" rel="noopener" class="portfolio-link">
                     Visit Live Store <i class="fa-solid fa-arrow-right"></i>
                 </a>
             </div>
@@ -919,17 +930,17 @@
                 <h4><i class="fa-solid fa-rectangle-ad"></i> Digital Marketing Options:</h4>
                 <div class="options-grid">
                     <div class="option-btn" onclick="toggleOption(this)">Pixel Setup & Interactive CAPI Integration</div>
-                    <div class="option-btn" onclick="toggleOption(this)">Paid Advertising Campaign Management</div>
-                    <div class="option-btn" onclick="toggleOption(this)">Abandoned Cart Automation</div>
-                    <div class="option-btn" onclick="toggleOption(this)">SEO Optimization for Stores</div>
+                    <div class="option-btn" onclick="toggleOption(this)">Paid Ad Campaigns Management</div>
+                    <div class="option-btn" onclick="toggleOption(this)">Abandoned Cart Automation & Recovery</div>
+                    <div class="option-btn" onclick="toggleOption(this)">E-Commerce SEO Optimization</div>
                 </div>
             </div>
 
             <div class="summary-box">
                 <p id="selected-summary" style="color: var(--text-muted); font-size: 1.1rem;">Selected Platform: <strong style="color:#60a5fa">Salla</strong></p>
                 <div style="margin-top: 25px;">
-                    <a id="whatsapp-link" href="https://wa.me/966500510823" target="_blank" class="btn btn-primary">
-                        <i class="fa-brands fa-whatsapp"></i> Send Order Details via WhatsApp
+                    <a id="whatsapp-link" href="https://wa.me/966500510823" target="_blank" rel="noopener" class="btn btn-primary">
+                        <i class="fa-brands fa-whatsapp"></i> Send Project Details via WhatsApp
                     </a>
                 </div>
             </div>
@@ -938,7 +949,7 @@
     </div>
 
     <!-- Floating WhatsApp -->
-    <a href="https://wa.me/966500510823" target="_blank" class="floating-wa" title="Chat on WhatsApp">
+    <a href="https://wa.me/966500510823" target="_blank" rel="noopener" class="floating-wa" title="Contact via WhatsApp">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
@@ -974,14 +985,14 @@
             
             let summaryHTML = "Selected Platform: <strong style='color:#60a5fa'>" + currentPlatform + "</strong>";
             
-            if(servicesList.length > 0) {
+            if (servicesList.length > 0) {
                 summaryHTML += "<br>Selected Services: <strong style='color:#10b981'>" + servicesList.join(", ") + "</strong>";
             }
             
             summaryText.innerHTML = summaryHTML;
             
             let textMsg = "Hello Ramzy, I would like to inquire about your services (" + currentPlatform + " platform)";
-            if(servicesList.length > 0) {
+            if (servicesList.length > 0) {
                 textMsg += " with the following services: " + servicesList.join(", ");
             }
             
